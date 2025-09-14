@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* AI Code Writer Dark Theme */
+    --background: 222 84% 4%;
+    --foreground: 210 40% 98%;
+
+    --card: 225 25% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 225 25% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Tech Purple Primary */
+    --primary: 263 70% 50%;
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 263 70% 65%;
+
+    /* Electric Blue Accent */
+    --secondary: 198 93% 60%;
+    --secondary-foreground: 222 84% 4%;
+
+    --muted: 225 25% 12%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 198 93% 60%;
+    --accent-foreground: 222 84% 4%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 225 25% 18%;
+    --input: 225 25% 12%;
+    --ring: 263 70% 50%;
+
+    /* Editor Colors */
+    --editor-bg: 225 25% 6%;
+    --editor-border: 225 25% 15%;
+    --code-highlight: 263 70% 50%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--primary)));
+    --gradient-bg: linear-gradient(180deg, hsl(var(--background)), hsl(225 25% 6%));
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Shadows */
+    --shadow-glow: 0 0 20px hsl(var(--primary) / 0.3);
+    --shadow-accent: 0 0 30px hsl(var(--accent) / 0.2);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Light theme optimized for AI Code Writer */
+  .light {
+    --background: 255 100% 99%;
+    --foreground: 225 25% 15%;
+
+    --card: 255 100% 98%;
+    --card-foreground: 225 25% 15%;
+
+    --popover: 255 100% 98%;
+    --popover-foreground: 225 25% 15%;
+
+    --primary: 263 70% 50%;
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 263 70% 65%;
+
+    --secondary: 198 93% 60%;
+    --secondary-foreground: 255 100% 99%;
+
+    --muted: 225 25% 95%;
+    --muted-foreground: 225 25% 45%;
+
+    --accent: 198 93% 60%;
+    --accent-foreground: 255 100% 99%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 225 25% 88%;
+    --input: 225 25% 95%;
+    --ring: 263 70% 50%;
+
+    --editor-bg: 255 100% 98%;
+    --editor-border: 225 25% 85%;
+    --code-highlight: 263 70% 50%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--primary)));
+    --gradient-bg: linear-gradient(180deg, hsl(var(--background)), hsl(225 25% 96%));
+
+    --shadow-glow: 0 0 20px hsl(var(--primary) / 0.2);
+    --shadow-accent: 0 0 30px hsl(var(--accent) / 0.15);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
